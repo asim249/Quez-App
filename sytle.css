@@ -1,0 +1,84 @@
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    
+        body {
+            background: linear-gradient(135deg, #2980b9, #6dd5fa);
+            color: #2c3e50;
+        }
+    
+        .main {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+    
+        #box {
+            width: 90%;
+            max-width: 500px;
+            padding: 25px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            background-color: #ffffff;
+            border-radius: 15px;
+            transition: transform 0.3s ease-in-out;
+        }
+    
+        #box:hover {
+            transform: scale(1.02);
+        }
+    
+        #quesBox {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: #34495e;
+        }
+    
+        .row {
+            width: 100%;
+            margin: 1rem 0;
+            padding: 10px;
+            background: #ecf0f1;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: background 0.3s;
+        }
+    
+        .row:hover {
+            background: #dfe6e9;
+        }
+    
+        .Option {
+            transform: scale(1.3);
+            accent-color: #3498db;
+            cursor: pointer;
+        }
+    
+        .btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #2ecc71;
+            font-size: 20px;
+            border: none;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+    
+        .btn:hover {
+            background-color: #27ae60;
+        }
+    
+        h3, h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
